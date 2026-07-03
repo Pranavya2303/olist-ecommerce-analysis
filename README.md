@@ -233,7 +233,7 @@ For detailed findings, business recommendations, and analytical observations, re
 
 **Pranavya Ponna**
 
-ata Analyst | SQL | Python | Power BI | Tableau | Excel
+Data Analyst | SQL | Python | Power BI | Tableau | Excel
 
 **GitHub:** https://github.com/Pranavya2303
 
