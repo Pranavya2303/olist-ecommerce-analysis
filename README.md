@@ -40,7 +40,7 @@ Dataset Name: Olist Brazilian E-Commerce Public Dataset
 
 Source: Kaggle
 
-Dataset Link: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+Dataset Link: [Kaggle - Olist Brazilian E-Commerce Dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
 
 ### Dataset Description
 
@@ -223,44 +223,18 @@ For detailed findings, business recommendations, and analytical observations, re
 
 ## Future Improvements
 
-- Build a predictive sales forecasting model.
-- Develop customer churn prediction.
+- Develop a customer churn prediction model.
+- Build a sales forecasting model.
 - Automate data refresh using Power BI Service.
-- Deploy dashboards to the Power BI Service.
 - Create an end-to-end ETL pipeline.
-- Build machine learning models for customer lifetime value prediction.
-
-## Project Status
-
-Completed
-
-- [x] SQL Database Design
-- [x] Data Cleaning
-- [x] Business Analysis
-- [x] Python EDA
-- [x] Power BI Dashboard
-- [x] RFM Customer Segmentation
-- [x] Business Documentation
 
 
 ## Author
 
 **Pranavya Ponna**
 
-Aspiring Data Analyst skilled in SQL, Python, Power BI, Tableau, and Excel.
+Data Analyst | SQL | Python | Power BI | Tableau | Excel
 
 **GitHub:** https://github.com/Pranavya2303
 
 **LinkedIn:** https://www.linkedin.com/in/pranavyaponna
-
-
-## Skills Demonstrated
-
-- SQL (Joins, Aggregations, Window Functions)
-- Data Cleaning & Validation
-- Exploratory Data Analysis (EDA)
-- Python (Pandas, NumPy, Matplotlib)
-- Power BI Dashboard Development
-- Customer Segmentation (RFM Analysis)
-- Data Visualization
-- Business Intelligence & Storytelling
